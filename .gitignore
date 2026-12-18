@@ -1,0 +1,17 @@
+# Unreal generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+# Visual Studio / OS
+Build/Intermediate/
+*.DS_Store
+Thumbs.db
